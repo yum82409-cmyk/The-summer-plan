@@ -1,0 +1,21 @@
+﻿# VS Code
+.vscode/
+
+# macOS / Windows temp files
+Thumbs.db
+Desktop.ini
+
+# Python / Node / build caches
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+# Archives
+*.zip
+*.rar
+*.7z
